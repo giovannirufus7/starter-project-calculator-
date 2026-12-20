@@ -52,11 +52,11 @@ double DIVIDE (double A,double B) {
     if (answer == 'n' || answer == 'N') {
         cout << "Thanks for using Giovanni's calculator have a good one!" << endl;
     }
-
+    if (false) {};
 
 
 // tester111
-
+// even more test comments.
 
 
     return 0;
