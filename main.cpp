@@ -25,7 +25,7 @@ double DIVIDE (double A,double B) {
 
         cout<< "Welcome to Giovanni's Calculator!" << endl;
         while (answer == 'y' || answer == 'Y') {
-            cout<< "please enter the mathematic symbol :)" << endl;
+            cout<< "Please enter the mathematic symbol :)" << endl;
             cin >> symbol;
             cout<< "enter your first numbers" << endl;
             cin >> int1;
